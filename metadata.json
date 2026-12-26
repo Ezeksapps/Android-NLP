@@ -1,20 +1,26 @@
-{
-  "models": {
-    "en-es": {
-      "checksum": "f1256864a082fdbc2a979d34b210d2d952a8ef74cbda96785c8897da5621c00c",
-      "size": 68494998
-    },
-    "en-ja": {
-      "checksum": "46183b317030916a7a8520f24dcaa1cc5c5f685fa1a240738fead1361b4df2c9",
-      "size": 53042750
-    },
-    "es-en": {
-      "checksum": "a8b8ddb4d82029fdcf3153ddc7176345dc51d97698215e4b8f5d09138b112d02",
-      "size": 67657527
-    },
-    "ja-en": {
-      "checksum": "4dcfc6995facc1b41618752bff2e66a423765a27ab19c1e4cbdf063b5d36d0f0",
-      "size": 64663701
-    }
+[
+  {
+    "sourceLang": "en",
+    "targetLang": "es",
+    "checksum": "f1256864a082fdbc2a979d34b210d2d952a8ef74cbda96785c8897da5621c00c",
+    "size": 68494998
+  },
+  {
+    "sourceLang": "en",
+    "targetLang": "ja",
+    "checksum": "46183b317030916a7a8520f24dcaa1cc5c5f685fa1a240738fead1361b4df2c9",
+    "size": 53042750
+  },
+  {
+    "sourceLang": "es",
+    "targetLang": "en",
+    "checksum": "a8b8ddb4d82029fdcf3153ddc7176345dc51d97698215e4b8f5d09138b112d02",
+    "size": 67657527
+  },
+  {
+    "sourceLang": "ja",
+    "targetLang": "en",
+    "checksum": "4dcfc6995facc1b41618752bff2e66a423765a27ab19c1e4cbdf063b5d36d0f0",
+    "size": 64663701
   }
-}
+]
